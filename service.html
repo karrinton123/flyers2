@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holidays classes flyers</title>
+    <a href="home.html">home</a>
+    <a href="service.html">service</a>
+</head>
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+        background: #e5e5e5;
+        display: flex;
+        justify-content: center;
+        padding: 30px;
+    }
+    flyers{
+        width: 850px;
+        background: #fff;
+        padding: 30px;
+    }
+    /*header*/
+    .header{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .logo-box{
+        width: 100px;
+        height: 100px;
+        background: #003fa3;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+    }
+    .logo-box h2{
+        font-size: 45px;
+    }
+    h1{
+        color: #003fa3;
+        font-size: 42px;
+    }
+    h2{
+        color: #003fa3;
+        font-size: 35px;
+    }
+.banner{
+    display: inline-block;
+    background: #d51d2d;
+    color: #fff;
+    padding: 8px 25px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+p{
+    color: #555;
+    font-size: 14px;
+}
+/*photos*/
+.gallery{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.card{
+    width: 32%;
+    text-align: center;
+}
+.card img{
+width: 100px;
+height: 220px;
+object-fit: cover;
+border: 5px solid #003fa3;
+border-radius: 30px;
+}
+.card span{
+    display: block;
+    background: #003fa3;
+    color: #fff;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+/*blue banner*/
+.blue-banner{
+    background: #003fa3;
+    color: #fff;
+    margin-top: 30px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.start p{
+    font-size: 20px;
+    right: 80px;
+}
+.start h2{
+    color: #ffcc00;
+    font-size: 50px;
+}
+.text{
+    font-size: 20px;
+    text-align: right;
+}
+/*main content*/
+.content{
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+.programs,
+.registration{
+    flex: 1;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 3px solid #003fa3;
+}
+.programs h3{
+    background: #003fa3;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+.programs ul{
+    background: #e5e5e5;
+    list-style: none;
+    padding: 20px;
+}
+.programs li{
+    color: #003fa3;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+}
+.programs i{
+    color: #003fa3;
+    width: 30px;
+}
+.registration{
+    background: #132e7a;
+    padding: 20px;
+    border-radius: 20px;
+}
+.reg-title{
+    background: red;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+.offer h1{
+    color: #ffd028;
+    font-size: 50px;
+    margin: 20px 0;
+}
+.spaces{
+    text-align: center;
+    padding: 20px;
+}
+.spaces p{
+    color: #fff;
+    padding: 15px;
+}
+.spaces h2{
+    color: #fff;
+    padding: 15px;
+}
+.btn{
+    display: block;
+    margin: 20px auto;
+    background: #ffb400;
+    color: #000;
+    border: none;
+    padding: 15px 35px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 40px;
+    cursor: pointer;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 25px;
+}
+.contact i{
+    color: #25d366;
+    font-size: 45px;
+}
+.contact p{
+    font-size: 18px;
+}
+/*footer*/
+footer{
+    background: #132e7a;
+    color: #fff;
+    margin-top: 30px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.footer i{
+    margin-right: 8px;
+}
+</style>
+<body>
+    <div class="flyers">
+        <!--Header-->
+        <div class="header">
+            <div class="logo-box">
+                <h2>N</h2>
+                <span>NgahTech Group</span>
+            </div>
+            <div class="title">
+                <h1>HOLIDAYS CLASSES</h1>
+                <h2>COURS DE VACANCE</h2>
+                <div class="banner">INTERNSHIP TRAINING</div>
+                <p>USE YOUR HOLIDAY WISELY</p>
+                <p>LEARN TODAY, LEAD TOMORROW</p>
+            </div>
+        </div>
+        <!--photos-->
+        <div class="gallery">
+            <div class="card">
+                <img src="photos/2.jpeg" alt="">
+                <span>PRACTICAL LEARNING</span>
+            </div>
+            <div class="card">
+                <img src="photos/3.jpeg" alt="">
+                <span>BUILD SKILLS</span>
+            </div>
+            <div class="card">
+                <img src="photos/4.jpeg" alt="">
+                <span>DISCOVER POTENTIALS</span>
+            </div>
+        </div>
+        <!--Blue banner-->
+        <div class="blue-banner">
+            <div class="start">
+                <p>STARTING</p>
+                <h1>JUNE</h1>
+            </div>
+            <div class="text">
+                Dont waste your Holidays <br>let kids Learn skills at NgahTech.
+            </div>
+        <!--content-->
+        <div class="content">
+            <div class="programs">
+                <h3>PROGRAMS OFFERED</h3>
+                <ul>
+                    <li><i class="fa-solid fa-file-word"></i>
+MICROSOFT OFFICE
+                    </li>
+                    <li><i class="fa-solid fa-code"></i>WEB PROGRAMIMG</li>
+                    <li><i class="fa-solid fa-palette"></i>GRAPHIC DESIGN</li>
+                    <li><i class="fa-solid fa-laptop-code"></i>SOFTWARE DEVELOPEMENT</li>
+                    <li><i class="fa-solid fa-robot"></i>ROBOTICS</li>
+                    <li><i class="fa-solid fa-book"></i>ENGLISH CLASSES</li>
+                    <li><i class="fa-solid fa-video"></i>VIDEO EDITTING</li>
+                    <li><i class="fa-solid fa-bullhorn"></i>DIGITAL MARKETTING</li>
+                </ul>
+            </div>
+            <div class="registration">
+                <div class="reg-title">
+                <h3>REGISTRATION ONGOING</h3>
+                </div>
+                <div class="offer">
+                    <h1 >20% OFF</h1><br>
+                    <p>FOR EARLY REGISTRATION</p>
+                </div><br>
+                <h2>Limited space available</h2> <br>
+               <div class="btn">REGISTER NOW</div> <br><br><br>
+                <div class="contact">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div>
+                        <p>+237654431857</p>
+                        <p>651939335</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <!--footer-->
+        <footer>
+            <div>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                NgahTech
+            </div>
+            <div>www.ngahtech.com</div>
+            <div>
+                <i class="fa-solid fa-location-dot"></i>
+                SIMBOCK, BON BENIER
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

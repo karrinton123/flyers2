@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ddd;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.flyer{
+    width:900px;
+    background:#fff;
+}
+.logo-box{
+        width: 100px;
+        height: 100px;
+        background: #003fa3;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+    }
+    .logo-box h2{
+        font-size: 45px;
+    }
+
+.header{
+    position:relative;
+}
+
+.banner{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.logo{
+    position:absolute;
+    left:20px;
+    top:20px;
+    width:120px;
+    background:#fff;
+    padding:8px;
+}
+
+.blue-section{
+    background:#1127d7;
+    color:#fff;
+    padding:40px;
+    position:relative;
+}
+
+.title h1{
+    font-size:46px;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.lady{
+    position:absolute;
+    right:30px;
+    bottom:-10px;
+    width:180px;
+}
+
+.courses{
+    padding:40px;
+    position:relative;
+}
+
+.course-title{
+    color:#f58c1f;
+    font-size:24px;
+    margin-bottom:25px;
+}
+
+.course-title span{
+    color:#2448d7;
+}
+
+.english{
+    position:absolute;
+    right:30px;
+    top:30px;
+    width:140px;
+}
+
+.button{
+    width:300px;
+    margin:20px auto;
+    background:#1438e0;
+    color:white;
+    text-align:center;
+    padding:15px;
+    border-radius:40px;
+    font-size:36px;
+    font-weight:bold;
+}
+
+.course-list{
+    display:flex;
+    justify-content:space-between;
+    margin-top:30px;
+}
+
+.course-list ul{
+    list-style:none;
+}
+
+.course-list li{
+    margin:15px 0;
+    color:#1737d4;
+    font-size:22px;
+    text-transform:uppercase;
+}
+
+.course-list li:nth-child(even){
+    color:#f48b1d;
+}
+
+.services{
+    color:#fff;
+    padding:30px;
+}
+
+.services h2{
+    background: #1234d4;
+    text-align:center;
+    margin-bottom:20px;
+    font-size:42px;
+}
+
+.services p{
+    color: #1234d4;
+    margin:12px 0;
+    font-size:22px;
+}
+
+footer{
+    background:#0f1b80;
+    color:#fff;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:20px;
+    font-size:18px;
+}
